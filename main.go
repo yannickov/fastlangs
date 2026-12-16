@@ -15,7 +15,7 @@ import (
 	_ "github.com/go-sql-driver/mysql" // registers the MySQL driver
 )
 
-// Entry is one row of the dictionary.
+// Entry is one row of the dictionary..
 type Entry struct {
 	ID      int
 	Sign    string
