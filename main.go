@@ -21,3 +21,9 @@ type Entry struct {
 	Sign    string
 	Meaning string
 }
+
+// application holds the dependencies shared by all HTTP handlers.
+type application struct {
+	db   *sql.DB
+	page *template.Template
+}
